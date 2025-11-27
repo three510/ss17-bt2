@@ -1,0 +1,16 @@
+.mainTheme{
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+
+.lightMode{
+    background-color: white;
+    color: black;
+    padding: 15px;
+}
+
+.btn2{
+    background-color: black;
+    color: white;
+}
